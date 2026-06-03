@@ -17,7 +17,7 @@ o	i-0a2eab5a66fffc554
 •	Start Instance:
 o	i-0c28dbf825517efa7
 Lambda Function
-import boto3
+import boto3 
 
 ec2 = boto3.client('ec2')
 
